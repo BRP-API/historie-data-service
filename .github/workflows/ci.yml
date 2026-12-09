@@ -28,7 +28,7 @@ permissions:
   packages: write
 
 env:
-  NODE_VERSION: '20'
+  NODE_VERSION: '24'
   DOTNET_SOLUTION_FILE_PATH: src/HistorieDataService.sln
   APP_PROJECT_PATH: ./src/Historie.Data.Service
   APP_CSPROJ_FILE_PATH: ./src/Historie.Data.Service/Historie.Data.Service.csproj
